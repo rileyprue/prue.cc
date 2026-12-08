@@ -85,6 +85,95 @@ h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.18;font-weight:650;letter-spacing:-.0
 
 /* LinkedIn activity widget */
 .activity-section{padding-block:clamp(36px,5vw,68px)}.activity-section h2{font-size:clamp(30px,4vw,44px);margin-bottom:20px}.activity-panel{border:1px solid var(--line);border-radius:18px;background:#191c20;overflow:hidden}.activity-header{display:flex;align-items:center;gap:12px;padding:16px 22px;background:#ffffff04;border-bottom:1px solid var(--line)}.linkedin-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:7px;background:#0a66c2;color:white;font-size:27px;font-weight:750;letter-spacing:-.05em;line-height:1}.activity-header h3{font-size:18px;letter-spacing:-.02em}.activity-header p{font-size:12px;color:var(--muted)}.activity-header .activity-link{margin-left:auto}.activity-link{color:#a8cef8;font-size:13px;font-weight:600;display:inline-flex;align-items:center;min-height:44px}.activity-link:hover{text-decoration:underline}.activity-body{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.activity-post,.activity-feedback{padding:22px;min-width:0}.activity-feedback{border-left:1px solid var(--line);background:#10121455}.activity-eyebrow{color:var(--muted);font-size:12px;margin-bottom:8px}.activity-post h3{font-size:24px;margin-bottom:10px}.activity-post>p:not(.activity-eyebrow),.feedback-empty{font-size:14px;color:var(--muted)}.feedback-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;font-weight:650;margin-bottom:12px}.feedback-controls{display:flex;gap:4px}.feedback-controls[hidden]{display:none}.feedback-controls button{background:transparent;border:1px solid var(--line);border-radius:7px;min-width:44px;min-height:44px}.feedback-window{overflow:hidden}.feedback-track{display:flex;transition:transform 1s cubic-bezier(.25,.7,.25,1)}.feedback-card{flex:0 0 100%;min-width:0;padding:16px;background:#ffffff07;border:1px solid var(--line);border-radius:12px;overflow-wrap:anywhere}.feedback-card blockquote{margin:0 0 12px;font-size:15px;line-height:1.6;white-space:pre-wrap}.feedback-card strong{display:block;font-size:13px}.feedback-card small{font-size:12px;color:var(--muted)}#linkedin-embed iframe{width:100%;border:0;border-radius:8px;display:block;margin-top:14px} @media(max-width:720px){.activity-body{grid-template-columns:minmax(0,1fr)}.activity-feedback{border-left:0;border-top:1px solid var(--line)}.activity-header,.activity-post,.activity-feedback{padding:16px}.links{overflow-x:auto;gap:12px;justify-content:flex-start}.links a{flex-shrink:0}}@media(prefers-reduced-motion:reduce){.feedback-track{transition:none}}
+
+/* Mobile-only polish */
+@media screen and (max-width:720px){
+ :root{--gutter:clamp(16px,5vw,30px);--space:clamp(38px,7vw,56px);--radius:16px}
+ html{scroll-padding-top:106px}
+ body{font-size:16px;line-height:1.65;overflow-wrap:break-word}
+ .nav-inner{display:flex;flex-direction:column;align-items:stretch;gap:0;min-height:0;padding:8px 0 0}
+ .brand{font-size:20px;min-height:34px;align-self:flex-start}
+ .links{display:flex;justify-content:space-between;align-items:center;gap:8px;min-width:0;overflow-x:auto;scrollbar-width:none}
+ .links::-webkit-scrollbar{display:none}
+ .links a{font-size:clamp(11px,3.1vw,14px);min-height:44px;flex:none;line-height:1.15}
+ .links a[href="#updates"] + a[href="#updates"]{display:none}
+ .hero{min-height:clamp(490px,calc(76svh - 30px),690px);padding:clamp(90px,20svh,180px) 0 18px;justify-content:flex-end}
+ .hero:before{background:linear-gradient(0deg,#101214 0%,#101214ed 16%,#101214ab 47%,#10121435 78%,#1012140a 100%)}
+ .gallery img{object-position:center center}
+ .hero h1{font-size:clamp(48px,13.5vw,82px);margin:9px 0 13px;letter-spacing:-.065em}
+ .hero .kicker{font-size:11px;letter-spacing:.13em}
+ .tagline{font-size:clamp(20px,5.3vw,29px);line-height:1.38;max-width:490px}
+ .hero-status{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-top:16px;font-size:13px;line-height:1.5}
+ .hero-status span+span{border:0;padding-left:15px}
+ .actions{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:22px}
+ .hero .primary{padding:10px 15px;font-size:14px;min-height:48px;text-align:center}
+ .hero .secondary{font-size:14px;padding-inline:8px}
+ .gallery-bar{position:relative;bottom:auto;margin-top:22px;padding-top:8px;grid-template-columns:1fr auto;gap:0 8px}
+ .gallery-label{font-size:11px}
+ .controls{grid-row:1;grid-column:1/-1;justify-content:center;pointer-events:none}
+ .controls button{width:32px;height:44px;pointer-events:auto}
+ .controls button:after{width:13px}.controls button[aria-current=true]:after{width:20px}
+ .gallery-label{grid-row:1;grid-column:1;align-self:center;justify-self:start;z-index:1;pointer-events:none}
+ .arrows{grid-row:1;grid-column:2;z-index:2;gap:5px}
+ .arrow{width:44px;height:44px}
+ .section h2{font-size:clamp(29px,8vw,43px);line-height:1.15;letter-spacing:-.04em;margin-bottom:16px}
+ .section-label{font-size:10px;margin-bottom:9px}
+ .about,.education,.recognition{gap:18px}
+ .about h2{margin:0}
+ .about p:not(.section-label),.education p:not(.section-label){font-size:16px;line-height:1.75}
+ .about .section-label,.education .section-label{font-size:10px;color:var(--red);line-height:1.4}
+ .focus-list{gap:6px;margin-top:16px}.focus-list span{font-size:12px;padding:5px 10px}
+ .activity-section,.social-section{padding-block:34px 40px}
+ .activity-panel,.social-widget{border-radius:15px}
+ .activity-header,.activity-post,.activity-feedback{padding:16px}
+ .activity-header{gap:10px}
+ .activity-header>div{min-width:0}
+ .linkedin-mark{width:36px;height:36px;flex:none;font-size:25px}
+ .activity-header h3{font-size:17px}
+ .activity-header p{font-size:11px;line-height:1.4}
+ .activity-header .activity-link{font-size:12px;flex:none}
+ .activity-post h3{font-size:23px;line-height:1.2;margin-bottom:9px}
+ .activity-post>p:not(.activity-eyebrow),.feedback-empty{font-size:14px;line-height:1.65}
+ .activity-eyebrow{font-size:11px;line-height:1.5}
+ .activity-feedback{padding-top:14px;padding-bottom:12px}
+ .feedback-heading{margin-bottom:8px;flex-wrap:wrap}
+ .feedback-card{padding:14px}.feedback-card blockquote{font-size:15px;line-height:1.6}
+ #linkedin-embed iframe,.social-embed iframe{max-width:100%;width:100%}
+ .next,.job{grid-template-columns:48px minmax(0,1fr);gap:8px 12px;padding:16px 12px;align-items:start}
+ .next{margin-bottom:22px;border-radius:14px}
+ .company-logo{width:48px;height:48px;border-radius:10px;padding:6px;grid-row:1}
+ .next h3,.job h3{font-size:19px;line-height:1.25;letter-spacing:-.025em;margin-bottom:5px}
+ .company-name{font-size:13px;line-height:1.45}
+ .role-description{font-size:14px;line-height:1.65;margin-top:8px}
+ .date{font-size:12px;line-height:1.5}
+ .history-label{margin-left:12px;font-size:12px}
+ .education img{width:100%;max-width:420px;aspect-ratio:5/4;object-position:center 32%;justify-self:center;border-radius:14px}
+ .honours{gap:6px 16px;margin-top:14px}.honours span{font-size:13px;line-height:1.45;padding:9px 0}
+ .tile{padding:20px;border-radius:14px}.tile blockquote{font-size:19px;line-height:1.55;margin:10px 0 14px}
+ .award{min-height:clamp(270px,82vw,390px)}.award h3{font-size:24px}
+ .contact{gap:18px}.contact h2{margin-bottom:8px}.contact .primary{min-height:50px}
+ .footer{padding:16px 0 max(16px,env(safe-area-inset-bottom))}.footer .wrap{gap:8px;font-size:12px}
+}
+@media screen and (max-width:399px){
+ .gallery-bar{grid-template-columns:1fr auto}
+ .controls{grid-row:1;grid-column:1;justify-content:flex-start;pointer-events:auto}
+ .controls button{width:40px}
+ .gallery-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .actions{grid-template-columns:minmax(0,1fr) auto;gap:6px}
+ .hero .primary{font-size:13px;padding-inline:12px}
+ .hero .secondary{font-size:13px}
+}
+@media screen and (max-width:340px){
+ .links{gap:6px}
+ .links a{font-size:11px}
+ .hero .actions{grid-template-columns:1fr}
+ .hero .secondary{min-height:44px;justify-self:start;padding-inline:0}
+ .activity-header{gap:8px;padding-inline:12px}
+ .activity-header .activity-link{font-size:11px}
+ .next,.job{grid-template-columns:40px minmax(0,1fr);gap:8px 10px}
+ .company-logo{width:40px;height:40px}
+}
+
 </style></head><body><a class="skip" href="#top">Skip to content</a>
 <header class="nav"><div class="wrap nav-inner"><a class="brand" href="#top">Riley Prue</a><nav class="links" aria-label="Main navigation"><a href="#updates">Updates</a><a href="#updates">Updates</a><a href="#about">About me</a><a href="#experience">Career</a><a href="#education">Education</a><a href="#recognition">Recognition</a></nav></div></header>
 <main id="top" tabindex="-1"><section class="hero" aria-label="Introduction"><div class="intro-motion"><p class="kicker">Ontario, Canada</p><h1>Riley Prue</h1><p class="tagline">A hands-on approach to fire protection and life safety.</p><p class="hero-status"><span>UA Local 853 member</span><span>Apprenticeship start: January 2027</span></p><div class="actions"><a class="primary" href="#experience">Explore my experience</a><a class="secondary" href="https://ca.linkedin.com/in/rileyprue" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div><div class="gallery" aria-label="Personal photographs"><img src="assets/banner-1.jpg" alt="Personal photograph 1" class="active" fetchpriority="high"><img src="assets/banner-2.jpg" alt="Personal photograph 2" loading="lazy" aria-hidden="true"><img src="assets/banner-3.jpg" alt="Personal photograph 3" loading="lazy" aria-hidden="true"><img src="assets/banner-4.jpg" alt="Personal photograph 4" loading="lazy" aria-hidden="true"></div><div class="gallery-bar"><span class="gallery-label" aria-live="polite">Photo 1 of 4</span><div class="controls" role="group" aria-label="Choose photograph"><button type="button" aria-label="Show photograph 1" aria-current="true"></button><button type="button" aria-label="Show photograph 2" ></button><button type="button" aria-label="Show photograph 3" ></button><button type="button" aria-label="Show photograph 4" ></button></div><div class="arrows"><button class="arrow prev" type="button" aria-label="Previous photograph">‹</button><button class="arrow next-photo" type="button" aria-label="Next photograph">›</button></div></div></section>
